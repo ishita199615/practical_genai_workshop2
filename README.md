@@ -52,7 +52,7 @@ can override for a single run without editing anything.
 
 | File | What it's for |
 |---|---|
-| `demo1_visual.html` | **Present from this.** The visual interface — 40 envelopes, 8 chosen, a prioritized list out. |
+| `demo1_visual.html` | The visual interface — 40 envelopes, 8 chosen, a prioritized list out. |
 | `demo1_assistant.py` | The real agent. Run it live for a technical room. |
 | `mock_email_api.py` | The synthetic 40-message inbox. Never touches real mail. |
 | `offline_run.json` | A recorded run. Powers `--offline` and feeds the visual interface. |
