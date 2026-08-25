@@ -1,0 +1,18 @@
+# Demo 1 -- Personal Assistant agent
+# Tested August 2026. Pinned to minimums that are known to work together;
+# newer is generally fine, but pin exactly if you want a demo that cannot drift.
+#
+#   pip install -r requirements.txt
+
+langgraph>=1.2.11
+langchain-google-genai>=4.3.4
+langchain-core>=1.5.5
+pydantic>=2.0
+
+# Nothing else -- no dotenv package; .env parsing is ~20 lines in the script.
+#
+# --offline still needs langgraph and langchain-core: the graph is the same in
+# both modes, and only the model is swapped for a recording. langchain-google-
+# genai is the one package a purely offline run never imports.
+#
+# Genuinely zero-install fallback: demo1_visual.html, in any browser.

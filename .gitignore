@@ -1,0 +1,25 @@
+# Secrets -- never commit. The repo is public.
+.env
+.env.local
+*.key
+
+# The pty capture make_replay.py consumes. Regenerate it, don't version it.
+raw_ansi.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

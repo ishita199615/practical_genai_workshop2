@@ -1,0 +1,175 @@
+[
+  {
+    "content": "40 messages. I'll pull the metadata table first so I can see subjects and sizes without paying for bodies.",
+    "tool_calls": [
+      {
+        "name": "list_inbox_tool",
+        "args": {}
+      }
+    ]
+  },
+  {
+    "content": "Scanning the subjects. Most of this is newsletters, automated notices, and listserv traffic - none of it needs a decision. Eight look like they carry a real deadline or a person waiting on a reply. Note msg-004: 22 replies, but it's a research-computing reply-all chain, so length here signals noise, not importance. I'll open only the eight.",
+    "tool_calls": [
+      {
+        "name": "read_thread_tool",
+        "args": {
+          "message_id": "msg-001"
+        }
+      },
+      {
+        "name": "read_thread_tool",
+        "args": {
+          "message_id": "msg-003"
+        }
+      },
+      {
+        "name": "read_thread_tool",
+        "args": {
+          "message_id": "msg-005"
+        }
+      },
+      {
+        "name": "read_thread_tool",
+        "args": {
+          "message_id": "msg-006"
+        }
+      },
+      {
+        "name": "read_thread_tool",
+        "args": {
+          "message_id": "msg-007"
+        }
+      },
+      {
+        "name": "read_thread_tool",
+        "args": {
+          "message_id": "msg-009"
+        }
+      },
+      {
+        "name": "read_thread_tool",
+        "args": {
+          "message_id": "msg-030"
+        }
+      },
+      {
+        "name": "read_thread_tool",
+        "args": {
+          "message_id": "msg-036"
+        }
+      }
+    ]
+  },
+  {
+    "content": "Two things are urgent today and they're the same 5 PM deadline: the Section B completion roster, and a learner whose makeup assessment has to be recorded before that roster is filed or he loses his tuition reimbursement. Everything else has room.",
+    "tool_calls": [
+      {
+        "name": "submit_triage_tool",
+        "args": {
+          "action_items": [
+            {
+              "message_id": "msg-003",
+              "sender": "Rohan Venkataraman",
+              "priority": "CRITICAL",
+              "deadline": "today, before 5:00 PM",
+              "action": "Record Rohan Venkataraman's makeup assessment before you file the Section B roster",
+              "why": "Documented car accident, 94% on labs. His employer only reimburses if the certificate is dated this quarter - a slip to September costs him the tuition."
+            },
+            {
+              "message_id": "msg-001",
+              "sender": "HPE DSI Education Office",
+              "priority": "CRITICAL",
+              "deadline": "today, 5:00 PM",
+              "action": "File the missing completion records: all 19 for DSI 313 Section B, and 6 for Section A",
+              "why": "Roster closes at 5 PM. Section B learners are on employer reimbursement keyed to the certificate date."
+            },
+            {
+              "message_id": "msg-009",
+              "sender": "Dr. Naomi Abernathy (DSI Director)",
+              "priority": "HIGH",
+              "deadline": "Monday morning",
+              "action": "Send Abernathy the rationale for the 28-person cap - or ask for the TA line instead",
+              "why": "She offered to back either option. Deciding is the real task; the paragraph is ten minutes."
+            },
+            {
+              "message_id": "msg-007",
+              "sender": "UIT Information Security",
+              "priority": "HIGH",
+              "deadline": "within 21 days",
+              "action": "Complete the security awareness module (~25 min) at uh.edu/uit/training",
+              "why": "9 days overdue. Remote access is suspended automatically at 30 days."
+            },
+            {
+              "message_id": "msg-006",
+              "sender": "HPE DSI Events",
+              "priority": "HIGH",
+              "deadline": "Aug 21",
+              "action": "Confirm the Oct 8 seminar slot and send a talk title",
+              "why": "You said you'd answer this week. Miss Aug 21 and you drop to web-listing only."
+            },
+            {
+              "message_id": "msg-005",
+              "sender": "UH Data Governance Office",
+              "priority": "HIGH",
+              "deadline": "Aug 27",
+              "action": "Revise DUA-2026-0311 - sections 4.2, 6, and Appendix A",
+              "why": "Missing the date sends it back to the full queue and costs roughly six weeks."
+            },
+            {
+              "message_id": "msg-030",
+              "sender": "HPE DSI Training Operations",
+              "priority": "MEDIUM",
+              "deadline": "before fall enrollment opens",
+              "action": "Reply to Training Ops with the DSI 313 lab spec - 'same as summer' if nothing changed",
+              "why": "Second reminder, and it blocks image provisioning. Likely a one-line reply."
+            },
+            {
+              "message_id": "msg-036",
+              "sender": "J. of Educational Data",
+              "priority": "MEDIUM",
+              "deadline": "reply by Aug 13",
+              "action": "Accept or decline the JEDS-2026-0412 review request",
+              "why": "They asked for a yes/no within a week and that window is already closing."
+            }
+          ],
+          "skipped": [
+            "msg-002",
+            "msg-004",
+            "msg-008",
+            "msg-010",
+            "msg-011",
+            "msg-012",
+            "msg-013",
+            "msg-014",
+            "msg-015",
+            "msg-016",
+            "msg-017",
+            "msg-018",
+            "msg-019",
+            "msg-020",
+            "msg-021",
+            "msg-022",
+            "msg-023",
+            "msg-024",
+            "msg-025",
+            "msg-026",
+            "msg-027",
+            "msg-028",
+            "msg-029",
+            "msg-031",
+            "msg-032",
+            "msg-033",
+            "msg-034",
+            "msg-035",
+            "msg-037",
+            "msg-038",
+            "msg-039",
+            "msg-040"
+          ],
+          "note": "Both critical items share one 5 PM deadline and one blocks the other - record Rohan's assessment before you file the Section B roster. Dana Alvarez (msg-021) asked about coffee twice; not urgent, but she's waiting."
+        }
+      }
+    ]
+  }
+]
