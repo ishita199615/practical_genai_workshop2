@@ -2,6 +2,12 @@
 
 **Facilitator run sheet · slide 11 · workshop minutes 0:30–0:37**
 
+> **Slide numbers below refer to `GenAI_Workshop_60min_v4.pptx` (22 slides).**
+> They are hand-written, and the deck's own page numbers are text boxes rather
+> than fields, so neither renumbers itself. If you add or remove a slide, re-check
+> every "slide N" on this page. The ones that matter here are **11** (this demo),
+> **5** (three waves), **15** (guardrails), and **22** (weekend project).
+
 ---
 
 ## What's in this folder
@@ -173,7 +179,7 @@ around a tenth of a cent per triage. The naive version costs roughly double.
 **"Why LangGraph instead of just a while loop?"**
 For this demo you genuinely could write a while loop, and you'd learn more doing
 it. LangGraph earns its place when you add branches, retries, persistence, and a
-human-approval gate — which is the weekend project on slide 21.
+human-approval gate — which is the weekend project on slide 22.
 
 **"Does it work with Copilot instead of Gemini?"**
 Same graph, different model binding. Both are UHS-approved. The loop is the part
@@ -194,7 +200,7 @@ tool rather than left to the human. Different guarantee, and worth the contrast.
 - [x] Personal API key only
 - [x] Human-in-the-loop by construction — output is a to-do list, not an action
 
-Maps to slide 14: mock API = **least privilege**, no write tools = **read-only
+Maps to slide 15: mock API = **least privilege**, no write tools = **read-only
 default**, human executes the list = **human-in-the-loop**.
 
 ---
