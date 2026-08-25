@@ -1,0 +1,1 @@
+# practical_genai_workshop2
