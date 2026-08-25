@@ -8,15 +8,6 @@ prioritized action list. It is told nothing about any specific message.
 Built on [LangGraph](https://langchain-ai.github.io/langgraph/) with Google
 Gemini — both approved for UHS use.
 
----
-
-## Run it in ten seconds, with nothing installed
-
-Open **`demo1_visual.html`** in any browser. No Python, no API key, no network.
-Five steps you advance with <kbd>→</kbd> / <kbd>space</kbd>.
-
-That is also the fallback if anything else on this page fails.
-
 ## Run the real agent
 
 ```bash
